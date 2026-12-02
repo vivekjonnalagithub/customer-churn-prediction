@@ -1,0 +1,162 @@
+{
+  "baseline_accuracy_always_no": 0.735,
+  "results": [
+    {
+      "model": "Logistic Regression",
+      "threshold": 0.5,
+      "accuracy": 0.735,
+      "precision": 0.5,
+      "recall": 0.789,
+      "f1": 0.612,
+      "roc_auc": 0.842,
+      "best_params": {
+        "clf__C": 0.1
+      },
+      "cv_roc_auc": 0.846
+    },
+    {
+      "model": "Random Forest",
+      "threshold": 0.5,
+      "accuracy": 0.767,
+      "precision": 0.542,
+      "recall": 0.789,
+      "f1": 0.643,
+      "roc_auc": 0.845,
+      "best_params": {
+        "clf__max_depth": 10,
+        "clf__min_samples_leaf": 10,
+        "clf__n_estimators": 300
+      },
+      "cv_roc_auc": 0.848
+    }
+  ],
+  "best_model": "Random Forest",
+  "eda_churn_rates": {
+    "Contract": {
+      "Month-to-month": 0.427,
+      "One year": 0.113,
+      "Two year": 0.028
+    },
+    "InternetService": {
+      "Fiber optic": 0.419,
+      "DSL": 0.19,
+      "No": 0.074
+    },
+    "PaymentMethod": {
+      "Electronic check": 0.453,
+      "Mailed check": 0.191,
+      "Bank transfer (automatic)": 0.167,
+      "Credit card (automatic)": 0.152
+    },
+    "TenureGroup": {
+      "0-12m": 0.474,
+      "13-24m": 0.287,
+      "25-48m": 0.204,
+      "49-72m": 0.095
+    }
+  },
+  "top_logreg_odds_ratios": [
+    {
+      "feature": "tenure",
+      "coef": -0.754,
+      "odds_ratio": 0.47
+    },
+    {
+      "feature": "Contract_Two year",
+      "coef": -0.738,
+      "odds_ratio": 0.478
+    },
+    {
+      "feature": "Contract_Month-to-month",
+      "coef": 0.72,
+      "odds_ratio": 2.054
+    },
+    {
+      "feature": "PhoneService_Yes",
+      "coef": -0.572,
+      "odds_ratio": 0.564
+    },
+    {
+      "feature": "InternetService_No",
+      "coef": -0.542,
+      "odds_ratio": 0.581
+    },
+    {
+      "feature": "InternetService_Fiber optic",
+      "coef": 0.522,
+      "odds_ratio": 1.686
+    },
+    {
+      "feature": "OnlineSecurity_Yes",
+      "coef": -0.392,
+      "odds_ratio": 0.676
+    },
+    {
+      "feature": "PaperlessBilling_Yes",
+      "coef": 0.342,
+      "odds_ratio": 1.408
+    },
+    {
+      "feature": "TechSupport_Yes",
+      "coef": -0.326,
+      "odds_ratio": 0.722
+    },
+    {
+      "feature": "PaymentMethod_Electronic check",
+      "coef": 0.279,
+      "odds_ratio": 1.322
+    }
+  ],
+  "top_permutation_importance": [
+    {
+      "feature": "Contract",
+      "importance": 0.0614,
+      "std": 0.0056
+    },
+    {
+      "feature": "InternetService",
+      "importance": 0.034,
+      "std": 0.0065
+    },
+    {
+      "feature": "tenure",
+      "importance": 0.0172,
+      "std": 0.0019
+    },
+    {
+      "feature": "TotalCharges",
+      "importance": 0.01,
+      "std": 0.0014
+    },
+    {
+      "feature": "TenureGroup",
+      "importance": 0.0089,
+      "std": 0.0011
+    },
+    {
+      "feature": "PaymentMethod",
+      "importance": 0.003,
+      "std": 0.0014
+    },
+    {
+      "feature": "AvgMonthlySpend",
+      "importance": 0.0011,
+      "std": 0.0022
+    },
+    {
+      "feature": "PhoneService",
+      "importance": 0.0009,
+      "std": 0.0003
+    },
+    {
+      "feature": "PaperlessBilling",
+      "importance": 0.0008,
+      "std": 0.0012
+    },
+    {
+      "feature": "OnlineSecurity",
+      "importance": 0.0008,
+      "std": 0.0007
+    }
+  ]
+}
